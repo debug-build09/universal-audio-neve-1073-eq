@@ -62,3 +62,4 @@ Adopt one habit from day one: set the high-pass filter before you touch any EQ b
 Universal Audio and Neve are trademarks of their respective owners. The Neve 1073 EQ plugin is an emulation product; behavior and UI may vary by version and Windows environment.
 
 <!-- m:fd5cc51db6 -->
+
